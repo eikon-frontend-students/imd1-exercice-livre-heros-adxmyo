@@ -1,8 +1,47 @@
 body {
-  background-color: #1a1a1a;
-  color: white;
+  background: #101010;
+  color: #d3d3d3;
+  font-size: 24px;
+  font-family: itim;
+  max-width: 52%;
+  margin: 30px auto;
 }
 
 a {
-  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;   
+  color: #3A3A3A;
+  font-size: 128px;
+  width: 21.5%;
+  height: calc(100vh - 60px);
+  position: fixed;
+  border-radius: 30px;
+  top: 30px;
+  text-decoration: none;
+}
+
+.left {
+  left: 1.25%;
+}
+
+.right {
+  right: 1.25%;
+}
+
+a:hover {
+  background-color: #212121;
+  color: #454545;
+  transform: scale(102%);
+  transition: all 0.2s ease;
+}
+
+img {
+  max-width: 100%;
+  border-radius: 30px;
+}
+
+p {
+  margin: 30px 0;
+  line-height: 130%;
 }
